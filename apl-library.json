@@ -1,0 +1,20 @@
+{
+  "name": "django_stubs_ext",
+  "package": "django-stubs-ext",
+  "version": "1.0.0",
+  "title": "مكتبة django_stubs_ext للغة APL",
+  "description": "مكتبة django_stubs_ext للغة APL. كلمات عربية للغة APL تلف حزمة django_stubs_ext.",
+  "entry": "django_stubs_ext_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-stubs-ext"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_stubs_ext"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_stubs_ext"
+}
