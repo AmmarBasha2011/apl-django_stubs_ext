@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة django_stubs_ext للغة APL
 
 مكتبة django_stubs_ext للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `django_stubs_ext`.
